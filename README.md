@@ -136,3 +136,10 @@ Project-owned code and documentation are available under the [MIT license](LICEN
 See the [third-party notices](THIRD_PARTY_NOTICES.md) for dependency and source
 rights. Jeremy Longworth maintains the project. Support ongoing development and
 maintenance through [GitHub Sponsors](https://github.com/sponsors/jeremylongworth-source).
+
+## Project policies
+
+- [CODE OF CONDUCT](CODE_OF_CONDUCT.md)
+- [CHANGELOG](CHANGELOG.md)
+
+Part of the [PMGate ecosystem](https://pmgate.ai/).
