@@ -1,0 +1,36 @@
+{
+  "$schema": "https://context7.com/schema/context7.json",
+  "branch": "main",
+  "projectTitle": "PMGate AgentAgriculture",
+  "description": "Bilingual public source preview for Canadian agriculture record reconciliation, observation review, and auditable handoffs.",
+  "folders": [
+    "docs/wiki",
+    "docs/workflows"
+  ],
+  "excludeFolders": [
+    "agents",
+    "skills",
+    "skillsets",
+    "tests",
+    "evaluation_tools",
+    "scripts",
+    "workflow_tools",
+    "src",
+    "registries",
+    "examples",
+    "router",
+    "templates",
+    "schemas"
+  ],
+  "excludeFiles": [
+    "CHANGELOG.md",
+    "CODE_OF_CONDUCT.md",
+    "_Sidebar.md",
+    "_Footer.md"
+  ],
+  "rules": [
+    "The developer preview contains 17 skills, seven workflows, and English and French synthetic examples. Load selected source instructions manually; no automatic install or field evaluation is claimed.",
+    "Keep original records, corrections, units, and missing quantities visible. Separate reviewed subtotals from raw totals and do not infer agronomic or regulatory approval.",
+    "The Python record engine is 0.1.0a3; the wheel is distinct from the source skill catalog."
+  ]
+}
