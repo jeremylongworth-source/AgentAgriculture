@@ -153,7 +153,7 @@ Help fund bilingual examples, stronger checks for incomplete records, and cleare
 
 ## Project policies
 
-- [CODE OF CONDUCT](CODE_OF_CONDUCT.md)
+- [CODE OF CONDUCT](https://github.com/jeremylongworth-source/AgentAgriculture/blob/main/CODE_OF_CONDUCT.md)
 - [CHANGELOG](CHANGELOG.md)
 
 Part of the [PMGate ecosystem](https://pmgate.ai/).
