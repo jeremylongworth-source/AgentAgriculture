@@ -1,5 +1,7 @@
 # AgentAgriculture
 
+![AgentAgriculture banner with gold and olive field contours with a records ledger](docs/assets/agentagriculture-banner.jpg)
+
 Portable skills for AI-assisted work with Canadian agriculture records and
 observations. AgentAgriculture combines 17 focused skills into seven workflows
 for organizing evidence, checking calculations, and preparing local review
@@ -8,6 +10,12 @@ packages.
 [Quick start](#quick-start) · [Workflows](#choose-a-workflow) ·
 [Validation](#validation) · [Contributing](CONTRIBUTING.md) ·
 [Security](SECURITY.md) · [Sponsor](https://github.com/sponsors/jeremylongworth-source)
+
+## Try a bilingual reconciliation
+
+Compare the [English](https://github.com/jeremylongworth-source/AgentAgriculture/blob/main/examples/records-to-review/en.md) and [French](https://github.com/jeremylongworth-source/AgentAgriculture/blob/main/examples/records-to-review/fr.md) invented records. Walk through which entries were included, which were left out, and why the reviewed subtotal is different from the raw total. Keep unresolved records in the handoff.
+
+[Read the Wiki walkthrough](https://github.com/jeremylongworth-source/AgentAgriculture/wiki/Getting-Started#try-a-bilingual-reconciliation).
 
 ## Release status
 
@@ -18,6 +26,9 @@ packages.
 | Record engine | `0.1.0a3` |
 | Examples | Synthetic English and French workflows |
 | Verified Python setup | CPython 3.14.3 on Windows x64 |
+
+The preview manifest records the original candidate. The default branch includes
+subsequent documentation and presentation changes.
 
 ## Who this is for
 
@@ -126,7 +137,7 @@ reports.
 ## Documentation and contributions
 
 - [Roadmap](roadmap.md) and [preview scope](docs/release/initial-preview.md)
-- [GitHub wiki](https://github.com/jeremylongworth-source/AgentAgriculture/wiki) once published
+- [GitHub Wiki](https://github.com/jeremylongworth-source/AgentAgriculture/wiki)
 - [Contributing and local checks](CONTRIBUTING.md)
 - [Security policy](SECURITY.md) for vulnerability reporting
 
@@ -134,12 +145,15 @@ reports.
 
 Project-owned code and documentation are available under the [MIT license](LICENSE).
 See the [third-party notices](THIRD_PARTY_NOTICES.md) for dependency and source
-rights. Jeremy Longworth maintains the project. Support ongoing development and
-maintenance through [GitHub Sponsors](https://github.com/sponsors/jeremylongworth-source).
+rights. Jeremy Longworth maintains the project.
+
+### Support AgentAgriculture
+
+Help fund bilingual examples, stronger checks for incomplete records, and clearer evidence summaries that Canadian farm teams and advisers can review. [Sponsor AgentAgriculture development](https://github.com/sponsors/jeremylongworth-source) through GitHub Sponsors.
 
 ## Project policies
 
-- [CODE OF CONDUCT](CODE_OF_CONDUCT.md)
-- [CHANGELOG](CHANGELOG.md)
+- [CODE OF CONDUCT](https://github.com/jeremylongworth-source/AgentAgriculture/blob/main/CODE_OF_CONDUCT.md)
+- [CHANGELOG](https://github.com/jeremylongworth-source/AgentAgriculture/blob/main/CHANGELOG.md)
 
 Part of the [PMGate ecosystem](https://pmgate.ai/).
